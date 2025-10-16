@@ -1,0 +1,8 @@
+
+{
+  "name": "ChefMate – The Smart Kitchen Companion",
+  "description": "An AI-powered recipe generator that creates personalized recipes based on your available ingredients, dietary preferences, and cooking skill. Features a virtual pantry, voice-assisted cooking, and aims to reduce food waste.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
